@@ -1,4 +1,7 @@
-pandas==2.3.3
-scikit-learn==1.7.2
+--only-binary=:all:
+pandas==2.3.3; python_version < "3.15"
+pandas==3.1.2; python_version >= "3.15"
+scikit-learn==1.7.2; python_version < "3.15"
+scikit-learn==1.9.1; python_version >= "3.15"
 matplotlib==3.11.2
 ipykernel==7.4.0
