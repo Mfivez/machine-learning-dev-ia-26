@@ -1,0 +1,489 @@
+id_intervention,reglages_prevus,pieces_a_remplacer,type_velo,etat_transmission,assistance_electrique,duree_reelle_min,main_oeuvre_facturee_eur
+RV0358, 1 ,3,cargo,USE, Non ,41,32.80
+RV0291,0,0 pieces,CARGO,tres use,non,29,23.20
+RV0058,1,3 pieces,VILLE, Use ,non,34,27.20
+RV0128,0 reglages,?, Vtc , Tres Use ,non,20,16.00
+RV0211,3,0, Ville ,use,non,23,18.40
+RV0349,5,2 pieces,ville,use,non,40,32.00
+RV0218, 5 ,1,ville,use,0,23,18.40
+RV0350,1, 0 ,ville, Bon ,0,7,5.60
+RV0286,4, 2 ,ville,use, OUI ,46,36.80
+RV0193, 3 ,0,vtc, Bon , OUI ,21,16.80
+RV0425, 5 ,?, Ville ,use,oui,45,36.00
+RV0311,2 reglages,2,cargo, Use , Non ,31,24.80
+RV0073,0,, Vtc ,use, OUI ,24,19.20
+RV0102,2,2,cargo, Use , Non ,21,16.80
+RV0201,5,1 pieces, Ville ,NR,oui,32,25.60
+RV0199,,2, Vtc ,USE,non,38,30.40
+RV0341, 5 ,,VTC,bon, Non ,36,28.80
+RV0246,3 reglages,2,cargo, Bon ,oui,46,36.80
+RV0111, 5 ,1,vtc,bon,1,24,19.20
+RV0422, 0 ,2 pieces,vtc, Bon ,1,29,23.20
+RV0340, 3 ,0,VILLE,use,0,18,14.40
+RV0194,4 reglages,0 pieces,cargo,USE,non,19,15.20
+RV0239, 2 , 2 , Vtc , Bon ,1,37,29.60
+RV0222,4 reglages,2 pieces,ville, Use , OUI ,43,34.40
+RV0050,4 reglages,0 pieces,VILLE,bon,0,19,15.20
+RV0401,NR, 1 ,VILLE,tres use,non,22,17.60
+RV0020, 2 ,NR,ville, Tres Use ,non,21,16.80
+RV0375,3 reglages, 2 ,VILLE, Use ,non,34,27.20
+RV0479,0,0,VILLE,BON, OUI ,19,15.20
+RV0477,0,1,VTC, Bon ,oui,23,18.40
+RV0092, 3 ,1, Ville ,bon,0,30,24.00
+RV0086,2,2,cargo,tres use,0,37,29.60
+RV0404,3,1,CARGO,BON, Non ,30,24.00
+RV0098, 1 ,0 pieces,vtc,tres use, Non ,15,12.00
+RV0390, 3 ,0 pieces,VTC, Bon ,1,34,27.20
+RV0328,2 reglages,2 pieces,vtc,use,oui,38,30.40
+RV0067,5 reglages,0,VILLE,tres use,non,23,18.40
+RV0322,1 reglages,1 pieces, Vtc , Tres Use , Non ,18,14.40
+RV0010,5 reglages,1, Cargo ,USE,0,37,29.60
+RV0327,1 reglages,3 pieces, Ville ,use,0,27,21.60
+RV0462,5 reglages,3,VILLE,use, OUI ,48,38.40
+RV0076, 3 ,1 pieces, Ville ,USE,1,24,19.20
+RV0334, 2 ,1,ville,TRES USE,non,30,24.00
+RV0049,4 reglages, 1 , Vtc ,tres use,1,37,29.60
+RV0190,5 reglages, 0 , Vtc , Tres Use , Non ,29,23.20
+RV0061,2 reglages,3,CARGO,BON,0,30,24.00
+RV0457, 1 ,2,VTC,bon, Non ,20,16.00
+RV0298,4 reglages, 2 ,ville,TRES USE,0,32,25.60
+RV0151,4 reglages,0 pieces, Ville ,USE,0,27,21.60
+RV0175,,1 pieces, Vtc ,BON,non,28,22.40
+RV0214, 0 ,1,VILLE, Use ,non,20,16.00
+RV0476,5,4, Vtc ,USE,0,45,36.00
+RV0253,5,0, Vtc ,BON,non,17,13.60
+RV0124, 3 ,0 pieces,ville,BON,1,11,8.80
+RV0081,1,3, Ville ,NR,non,28,22.40
+RV0047,2,3 pieces, Cargo , Bon ,1,47,37.60
+RV0103, 5 ,2,VILLE,bon,0,29,23.20
+RV0079, 4 , 1 ,vtc,bon, Non ,28,22.40
+RV0305,5,2 pieces,vtc,USE, Non ,32,25.60
+RV0224, 0 , 0 ,VILLE, Bon ,0,11,8.80
+RV0407, 5 ,1,VTC, Bon ,0,25,20.00
+RV0448,3,2,CARGO, Use ,1,44,35.20
+RV0454, 4 ,2, Ville ,use,non,33,26.40
+RV0023,4 reglages,3,VTC,use,oui,40,32.00
+RV0326, 4 ,1 pieces,CARGO, Tres Use , Non ,37,29.60
+RV0216,5 reglages,0,cargo, Use ,0,25,20.00
+RV0029,4,0,VILLE,BON, Non ,19,15.20
+RV0024,2, 0 , Ville , Use ,oui,29,23.20
+RV0378, 2 , 2 ,ville,TRES USE, Non ,28,22.40
+RV0044, 2 ,0,vtc,BON, Non ,12,9.60
+RV0192,2 reglages, 1 ,vtc,bon,oui,27,21.60
+RV0466,3 reglages, 4 , Vtc , Bon ,1,52,41.60
+RV0019, 0 ,2,VILLE,TRES USE,non,25,20.00
+RV0423,0,1 pieces,CARGO,USE, Non ,17,13.60
+RV0108, 0 ,1 pieces,VILLE, Bon , Non ,13,10.40
+RV0038,3 reglages,1 pieces,VTC, Use ,0,26,20.80
+RV0470,3,2, Vtc ,USE,0,25,20.00
+RV0169,4 reglages, 1 , Vtc , Bon ,0,19,15.20
+RV0256,0 reglages,2, Cargo ,bon,oui,29,23.20
+RV0039,5 reglages,4 pieces,VTC, Use , OUI ,52,41.60
+RV0147,4,1 pieces, Ville ,TRES USE, OUI ,34,27.20
+RV0339,3 reglages, 0 ,VILLE,use, OUI ,15,12.00
+RV0197,3 reglages,0,VILLE, Tres Use , Non ,23,18.40
+RV0035,2,1 pieces, Cargo ,BON,0,25,20.00
+RV0471,?,2 pieces, Vtc , Tres Use ,1,46,36.80
+RV0449, 5 ,2 pieces,ville,BON,0,29,23.20
+RV0057,3 reglages,4, Vtc ,tres use,oui,58,46.40
+RV0046, 4 , 4 , Ville ,BON,oui,48,38.40
+RV0166, 2 , 1 ,cargo,TRES USE, OUI ,27,21.60
+RV0176, 3 ,3 pieces, Ville ,use,1,46,36.80
+RV0028,4,1 pieces,VILLE, Bon ,oui,23,18.40
+RV0041,3 reglages,1, Cargo ,BON,non,28,22.40
+RV0376,4,4, Ville , Use , Non ,40,32.00
+RV0206,,0 pieces,CARGO,BON,oui,18,14.40
+RV0257,1 reglages, 3 ,VILLE, Bon , Non ,26,20.80
+RV0011, 1 , 1 , Ville , Use ,oui,28,22.40
+RV0118, 3 ,2 pieces,vtc, Bon , Non ,27,21.60
+RV0356,5,2 pieces, Vtc ,BON,0,32,25.60
+RV0191,1 reglages,1,CARGO,bon,0,16,12.80
+RV0261,4,1 pieces,VILLE, Bon ,non,25,20.00
+RV0171,5 reglages, 0 ,ville,TRES USE, Non ,29,23.20
+RV0352,?, 0 ,CARGO,BON,non,12,9.60
+RV0314,5 reglages, 1 ,VILLE,use, Non ,24,19.20
+RV0398,0 reglages,0 pieces,ville,BON,non,12,9.60
+RV0068,0 reglages,2 pieces, Ville ,bon,0,13,10.40
+RV0382, 0 ,3, Cargo ,BON,0,38,30.40
+RV0141, 0 ,1 pieces,vtc,BON,0,7,5.60
+RV0398,0 reglages,0 pieces,ville,BON,non,12,9.60
+RV0177, 3 ,4,cargo, Bon ,0,29,23.20
+RV0386, 1 ,2,vtc, Use ,non,26,20.80
+RV0263,4,2 pieces,VILLE,BON,non,26,20.80
+RV0236,2 reglages,2 pieces, Ville , Bon , OUI ,32,25.60
+RV0437,NR, 2 ,ville,use, Non ,34,27.20
+RV0282,0,1 pieces,VTC, Use ,1,21,16.80
+RV0034,0 reglages,0,ville, Bon ,0,5,4.00
+RV0013,0,3 pieces,VILLE,BON,0,16,12.80
+RV0403,2 reglages,1 pieces,VTC,USE,non,23,18.40
+RV0273,2 reglages,2 pieces,VTC,use,1,37,29.60
+RV0203,4, 2 ,CARGO,bon,non,35,28.00
+RV0335,3,2 pieces,vtc, Bon , Non ,22,17.60
+RV0003,4,2 pieces,vtc,use,non,28,22.40
+RV0362, 1 ,1 pieces, Cargo ,BON,0,18,14.40
+RV0450, 3 ,0 pieces,VTC,bon,non,17,13.60
+RV0469,1,1,ville,USE,oui,24,19.20
+RV0154,1 reglages,0,ville,USE,1,21,16.80
+RV0040,4 reglages,2 pieces,ville, Bon , OUI ,48,38.40
+RV0080,4,1, Ville ,TRES USE,non,27,21.60
+RV0388,0,0 pieces,ville,,0,8,6.40
+RV0184,1 reglages, 2 , Vtc ,use,non,25,20.00
+RV0478, 5 ,0,vtc, Bon , Non ,25,20.00
+RV0416,3,1 pieces,VILLE, Use , Non ,24,19.20
+RV0220,2 reglages,0,cargo, Tres Use ,non,27,21.60
+RV0272, 5 ,1,ville, Use ,0,24,19.20
+RV0055,1, 1 , Ville ,bon,non,16,12.80
+RV0277, 2 ,1 pieces,vtc,use,non,18,14.40
+RV0031, 1 , 2 ,cargo,use,oui,36,28.80
+RV0200,2 reglages,3 pieces,VILLE,bon, OUI ,38,30.40
+RV0253,5,0, Vtc ,BON,non,17,13.60
+RV0149,2, 1 ,vtc,use,non,27,21.60
+RV0198,3 reglages,3,cargo,use, Non ,33,26.40
+RV0427,4,0 pieces, Ville , Bon ,0,16,12.80
+RV0251, 4 ,4 pieces,VILLE,use, Non ,44,35.20
+RV0235,1 reglages, 0 ,VTC,USE,0,15,12.00
+RV0445,2 reglages, 2 ,cargo, Tres Use ,1,52,41.60
+RV0391,4,2,VILLE, Use , Non ,30,24.00
+RV0237,5, 2 , Ville , Bon ,0,31,24.80
+RV0142, 2 ,2 pieces,VTC,USE,0,27,21.60
+RV0469,1,1,ville,USE,oui,24,19.20
+RV0137,4, 2 ,vtc, Bon , OUI ,38,30.40
+RV0062, 0 , 4 ,VILLE, Use , Non ,32,25.60
+RV0160,0 reglages, 4 , Vtc ,bon,non,35,28.00
+RV0105, 2 ,0 pieces,ville, Use ,0,20,16.00
+RV0059,3,3 pieces,CARGO,use, OUI ,50,40.00
+RV0165,,3 pieces,VILLE,BON, OUI ,35,28.00
+RV0066,4 reglages, 3 ,VTC, Use , Non ,38,30.40
+RV0381,0,2, Ville ,TRES USE, Non ,19,15.20
+RV0091,3,, Ville ,BON,0,18,14.40
+RV0337,0,1 pieces,vtc,bon, Non ,20,16.00
+RV0348,1 reglages,0 pieces,ville,BON,non,12,9.60
+RV0426, 2 ,0 pieces,ville,BON,non,14,11.20
+RV0331,3 reglages, 2 , Cargo ,bon,non,36,28.80
+RV0189,, 2 , Ville ,use,1,37,29.60
+RV0387, 3 ,2,VILLE, Tres Use ,0,21,16.80
+RV0259, 5 ,1 pieces,VILLE, Bon ,0,24,19.20
+RV0115,0,2, Ville , Bon ,oui,37,29.60
+RV0346,1 reglages,4 pieces,ville, Bon , Non ,26,20.80
+RV0474,5 reglages,1, Ville ,use,non,26,20.80
+RV0377, 1 ,0 pieces, Ville ,?,1,7,5.60
+RV0319,3 reglages, 1 ,ville,USE,oui,38,30.40
+RV0287,2,1,vtc, Use , OUI ,28,22.40
+RV0060,0, 3 ,VILLE,USE,non,23,18.40
+RV0357,1 reglages, 1 ,VILLE,USE,oui,23,18.40
+RV0002,4 reglages, 0 ,VILLE,BON, OUI ,26,20.80
+RV0247,1, 1 , Vtc , Use , OUI ,23,18.40
+RV0342, 0 ,1,VTC, Use , OUI ,16,12.80
+RV0458,2 reglages, 2 , Vtc , Bon , Non ,23,18.40
+RV0143, 1 , 1 , Ville ,bon,0,8,6.40
+RV0050,4 reglages,0 pieces,VILLE,bon,0,19,15.20
+RV0025, 5 ,1 pieces, Ville ,use,non,31,24.80
+RV0223, 0 ,1 pieces,vtc,tres use,0,27,21.60
+RV0389,4,4, Ville ,use,oui,49,39.20
+RV0101,2,2 pieces,vtc,USE, Non ,26,20.80
+RV0134, 0 ,2 pieces,VTC,bon,1,22,17.60
+RV0173,0,0, Cargo ,bon, Non ,21,16.80
+RV0146,5 reglages,4 pieces, Ville , Bon ,non,43,34.40
+RV0065,4,4,ville,TRES USE,1,59,47.20
+RV0226,5 reglages,2,VILLE,BON,non,28,22.40
+RV0330,1,1 pieces,CARGO,BON,0,19,15.20
+RV0266,4 reglages,2, Ville ,bon,oui,39,31.20
+RV0304, 5 , 3 ,vtc,USE, OUI ,49,39.20
+RV0318,0,2 pieces,VTC,use, OUI ,30,24.00
+RV0411,4 reglages,0, Cargo ,use, Non ,27,21.60
+RV0434,0,2,ville, Bon ,0,14,11.20
+RV0210, 4 ,1 pieces,ville,use, OUI ,26,20.80
+RV0183, 0 ,0,ville,USE,non,14,11.20
+RV0036,5 reglages, 4 ,vtc,TRES USE, Non ,46,36.80
+RV0204,3,2,VILLE, Bon , OUI ,36,28.80
+RV0112, 4 ,2 pieces,CARGO,TRES USE,1,52,41.60
+RV0133, 4 ,0, Ville ,BON,1,23,18.40
+RV0444,5 reglages,1 pieces,cargo,BON,non,27,21.60
+RV0138,0 reglages,1 pieces, Ville , Tres Use ,0,21,16.80
+RV0395,0 reglages,NR,ville, Use ,0,13,10.40
+RV0213,0,1 pieces,VILLE, Bon , Non ,15,12.00
+RV0309,5 reglages,2,vtc,use,non,39,31.20
+RV0071,2,0, Vtc ,USE,non,12,9.60
+RV0082, 5 ,1 pieces,VILLE, Bon , Non ,29,23.20
+RV0374,4 reglages, 1 ,VILLE,use,0,25,20.00
+RV0408,0, 1 ,VTC, Use ,0,11,8.80
+RV0255, 5 , 0 ,vtc, Use , Non ,20,16.00
+RV0212, 0 , 1 ,VILLE, Bon ,non,5,4.00
+RV0351,5,3,ville, Bon ,0,28,22.40
+RV0436,0 reglages,1,cargo, Use ,oui,27,21.60
+RV0265,0 reglages,2 pieces,VILLE,use,non,21,16.80
+RV0276,?, 3 ,VTC,USE,1,49,39.20
+RV0370, 3 ,4 pieces, Vtc ,USE,oui,56,44.80
+RV0231,4 reglages,0, Vtc ,use,1,23,18.40
+RV0006,2, 2 ,vtc,USE,0,30,24.00
+RV0463, 3 , 1 , Ville ,tres use,non,25,20.00
+RV0043, 4 ,0 pieces,VTC, Use , Non ,18,14.40
+RV0106,NR,2 pieces, Vtc ,bon,1,31,24.80
+RV0373,0,2, Ville , Tres Use ,1,35,28.00
+RV0159,3, 3 , Ville ,BON,non,28,22.40
+RV0432,4,?,VTC,use, Non ,30,24.00
+RV0250,4 reglages,1, Vtc ,bon,0,28,22.40
+RV0107,3,1 pieces,VTC,use, Non ,18,14.40
+RV0009, 1 ,3,VILLE, Use ,non,29,23.20
+RV0316,2,3,vtc, Use , OUI ,49,39.20
+RV0153,1, 2 ,cargo,bon,0,25,20.00
+RV0157,3 reglages,3 pieces,vtc,bon, Non ,28,22.40
+RV0361,5,2,ville,bon, Non ,24,19.20
+RV0442, 1 ,2 pieces, Vtc ,use, Non ,31,24.80
+RV0037, 1 , 0 , Ville ,BON,non,14,11.20
+RV0144,1 reglages,4,ville,BON,non,36,28.80
+RV0016, 2 , 0 ,cargo,USE, OUI ,28,22.40
+RV0397,1, 2 ,VILLE, Bon ,1,29,23.20
+RV0278,1, 4 ,vtc, Bon ,0,34,27.20
+RV0097,5, 3 ,ville, Tres Use , OUI ,46,36.80
+RV0244,1 reglages,0,cargo,TRES USE, Non ,24,19.20
+RV0005,2 reglages,1 pieces, Ville , Use , OUI ,22,17.60
+RV0417,0,1 pieces,vtc,?,0,11,8.80
+RV0384, 4 ,2,VILLE,tres use,oui,41,32.80
+RV0365, 2 ,1,vtc,BON,1,19,15.20
+RV0022,4,2,VILLE,USE, Non ,25,20.00
+RV0070, 1 ,2 pieces, Ville ,USE, OUI ,38,30.40
+RV0004, 2 ,3 pieces,VILLE, Use , Non ,32,25.60
+RV0421,3, 1 ,VTC,BON,non,22,17.60
+RV0242,1 reglages,3 pieces,ville,tres use,non,40,32.00
+RV0026,4 reglages,0 pieces, Vtc ,USE,non,26,20.80
+RV0131,3 reglages,4,ville, Bon ,0,36,28.80
+RV0188,2,2 pieces, Ville ,BON, Non ,25,20.00
+RV0015,2 reglages,0,VTC,use,non,13,10.40
+RV0094, 0 ,2 pieces, Ville , Use ,1,32,25.60
+RV0410,0, 0 ,VILLE,use,oui,10,8.00
+RV0368, 4 , 2 ,VILLE,BON, Non ,29,23.20
+RV0042,4 reglages,0 pieces,CARGO, Bon ,non,25,20.00
+RV0343,0 reglages, 4 ,ville,bon, OUI ,42,33.60
+RV0424,,0 pieces,VILLE, Use ,1,21,16.80
+RV0414, 4 ,0,CARGO, Use ,1,25,20.00
+RV0167,3 reglages,4 pieces, Ville , Tres Use , Non ,39,31.20
+RV0088,3,1, Vtc ,BON, OUI ,30,24.00
+RV0366,?,NR, Vtc ,USE,0,27,21.60
+RV0240,2 reglages,0, Ville ,bon, Non ,18,14.40
+RV0367,1,1, Ville ,use,1,24,19.20
+RV0056,2 reglages,0, Ville ,BON,0,13,10.40
+RV0289,5 reglages,1,CARGO, Bon ,0,31,24.80
+RV0306, 5 ,2 pieces,VTC, Bon , Non ,30,24.00
+RV0467, 2 , 0 ,cargo,tres use,0,24,19.20
+RV0302,2 reglages,2, Vtc ,use,non,31,24.80
+RV0238,, 1 ,CARGO,tres use,0,20,16.00
+RV0258,0 reglages,2,VILLE,BON,0,13,10.40
+RV0464,3, 2 ,VILLE, Tres Use , OUI ,43,34.40
+RV0332,5 reglages, 0 ,VTC,use, OUI ,29,23.20
+RV0269, 2 ,2,VILLE,BON,0,18,14.40
+RV0110,2 reglages,1,VILLE,USE,0,26,20.80
+RV0227,2,1 pieces, Cargo ,TRES USE, Non ,31,24.80
+RV0440,5,3,VILLE,use, Non ,45,36.00
+RV0051,5 reglages,2,VILLE,use, Non ,33,26.40
+RV0185,2 reglages,1, Ville ,USE, Non ,27,21.60
+RV0208,1, 1 ,VTC, Use , Non ,20,16.00
+RV0290, 0 ,1 pieces,ville, Bon ,1,12,9.60
+RV0294,1 reglages,0,ville,bon,0,13,10.40
+RV0262, 2 ,1,VILLE,USE,0,20,16.00
+RV0180, 1 ,2, Ville , Tres Use ,non,28,22.40
+RV0229,3 reglages,0 pieces,VTC, Bon ,non,15,12.00
+RV0435,5, 3 ,VTC, Bon , Non ,33,26.40
+RV0069, 3 ,2, Vtc , Bon ,0,22,17.60
+RV0230,1, 2 ,VTC,use,non,22,17.60
+RV0392, 1 , 1 , Vtc ,bon, Non ,15,12.00
+RV0363,0 reglages, 0 , Ville ,use,0,11,8.80
+RV0007,3 reglages, 0 ,ville, Use ,0,17,13.60
+RV0127, 4 , 1 , Ville , Bon , Non ,21,16.80
+RV0317,4 reglages,1 pieces, Vtc ,bon,oui,28,22.40
+RV0260,3, 1 ,ville,USE, Non ,14,11.20
+RV0217,4,2 pieces,VILLE,tres use,0,30,24.00
+RV0431,3, 1 ,ville,BON, Non ,19,15.20
+RV0117,5 reglages, 0 ,ville, Use , Non ,25,20.00
+RV0109,2,1,VTC, Bon , Non ,16,12.80
+RV0170, 5 ,1 pieces,ville, Use ,non,29,23.20
+RV0012,1 reglages,2, Vtc ,NR,1,33,26.40
+RV0268, 2 ,1 pieces, Ville , Bon ,0,9,7.20
+RV0017,0 reglages,3 pieces,ville,bon,0,19,15.20
+RV0275,0 reglages,4 pieces, Vtc ,BON, Non ,25,20.00
+RV0447,3 reglages,3 pieces,ville,bon,1,38,30.40
+RV0033,5 reglages, 0 ,VTC, Use ,oui,28,22.40
+RV0182, 1 , 4 , Vtc ,use, OUI ,45,36.00
+RV0205,4, 0 ,VILLE,BON,non,12,9.60
+RV0174,1, 1 , Ville ,TRES USE,0,27,21.60
+RV0461,?,0 pieces, Vtc , Use ,1,18,14.40
+RV0353, 4 ,1 pieces,vtc,USE,0,27,21.60
+RV0148, 1 ,1,vtc, Bon ,0,17,13.60
+RV0415, 0 ,0,CARGO,bon, Non ,11,8.80
+RV0113,2, 0 ,VILLE, Use ,1,25,20.00
+RV0063, 4 , 1 ,VILLE, Tres Use ,1,23,18.40
+RV0313,2,2 pieces,VTC, Use ,0,19,15.20
+RV0196, 4 ,1 pieces,VILLE, Use , OUI ,19,15.20
+RV0045,5 reglages,2 pieces, Ville ,tres use, Non ,42,33.60
+RV0156,3 reglages, 2 ,ville,use, Non ,26,20.80
+RV0225,1 reglages,1,CARGO,bon, Non ,21,16.80
+RV0243, 2 , 3 ,ville,bon, Non ,26,20.80
+RV0271,4,1 pieces,CARGO, Use ,oui,38,30.40
+RV0399, 2 ,1 pieces, Ville ,use, Non ,21,16.80
+RV0433, 3 ,1 pieces,ville,BON,0,22,17.60
+RV0140, 1 ,1,cargo, Use ,0,25,20.00
+RV0428,1, 2 ,VILLE,bon, Non ,14,11.20
+RV0345,3 reglages,1,VTC,USE,0,23,18.40
+RV0443, 2 ,2 pieces,VILLE, Bon ,0,23,18.40
+RV0303,4 reglages,1,vtc, Bon ,non,30,24.00
+RV0336,5 reglages,3 pieces, Vtc ,USE,non,40,32.00
+RV0206,,0 pieces,CARGO,BON,oui,18,14.40
+RV0163,5 reglages,2, Vtc ,use,1,50,40.00
+RV0001, 5 ,0 pieces,vtc, Bon ,1,31,24.80
+RV0233, 0 ,1 pieces,vtc,USE,non,17,13.60
+RV0385,1 reglages,2,vtc,NR,0,27,21.60
+RV0355,4 reglages,3 pieces, Cargo , Use ,non,30,24.00
+RV0232,,, Ville ,bon,oui,47,37.60
+RV0090,0 reglages,2,VILLE, Use ,1,28,22.40
+RV0132,3, 2 ,VILLE, Tres Use , Non ,33,26.40
+RV0480,4, 3 ,vtc,use,1,44,35.20
+RV0264,4,4 pieces,ville,TRES USE,0,35,28.00
+RV0249,3,2 pieces,ville, Use ,oui,41,32.80
+RV0252, 3 ,3, Ville ,BON,non,29,23.20
+RV0158, 5 , 4 ,VTC,use,0,48,38.40
+RV0292, 2 ,3 pieces, Vtc ,BON, OUI ,38,30.40
+RV0369, 3 ,2,ville, Use , Non ,24,19.20
+RV0315,3,3,cargo,USE,oui,48,38.40
+RV0296,2, 2 , Ville ,bon, Non ,25,20.00
+RV0150,3 reglages, 4 ,vtc,tres use,non,37,29.60
+RV0164,?, 1 ,ville, Use ,0,19,15.20
+RV0451,1, 3 ,cargo,bon, Non ,36,28.80
+RV0139,5 reglages, 1 , Vtc , Bon , Non ,22,17.60
+RV0095,1,1 pieces,ville, Bon ,0,21,16.80
+RV0027,4,2 pieces,vtc,USE, Non ,30,24.00
+RV0299,2, 2 , Ville ,BON, Non ,21,16.80
+RV0089, 3 ,3, Cargo , Use ,0,33,26.40
+RV0394,1,1,vtc,use, OUI ,26,20.80
+RV0441,0 reglages,4, Cargo ,bon,non,33,26.40
+RV0267,5 reglages,1, Ville , Use ,0,23,18.40
+RV0245, 1 ,0,VILLE,TRES USE,0,21,16.80
+RV0396, 3 ,2,VTC,USE,0,32,25.60
+RV0472,3 reglages,2 pieces,VILLE, Use , Non ,30,24.00
+RV0195, 3 ,1 pieces,VTC,use, Non ,23,18.40
+RV0155, 1 , 0 ,cargo,USE,1,25,20.00
+RV0468,3 reglages, 1 , Ville ,use,non,29,23.20
+RV0329, 5 ,3,VTC, Use ,1,49,39.20
+RV0008, 0 , 0 , Ville ,BON,1,14,11.20
+RV0372,0 reglages,1, Vtc ,bon,0,13,10.40
+RV0084, 3 ,1 pieces,VILLE,BON,0,22,17.60
+RV0032,0 reglages,0,ville,bon,non,9,7.20
+RV0178, 2 ,0 pieces,VILLE, Tres Use ,non,17,13.60
+RV0077,0 reglages,2 pieces,ville,USE,non,15,12.00
+RV0280,4,3 pieces, Ville , Bon ,1,41,32.80
+RV0344, 5 ,2 pieces, Ville , Tres Use , Non ,41,32.80
+RV0116,3 reglages,0,ville, Use ,0,21,16.80
+RV0228,5 reglages,0 pieces,VILLE,tres use, Non ,28,22.40
+RV0363,0 reglages, 0 , Ville ,use,0,11,8.80
+RV0412,3,0 pieces, Ville ,bon,non,5,4.00
+RV0405,1 reglages,2 pieces, Vtc , Tres Use ,non,28,22.40
+RV0413,4 reglages,2,vtc,bon, Non ,30,24.00
+RV0129, 0 , 4 , Vtc ,BON,1,40,32.00
+RV0359,4 reglages,1 pieces, Ville ,bon,non,26,20.80
+RV0323,1,1 pieces, Vtc ,tres use,1,32,25.60
+RV0123, 0 , 2 , Cargo ,use,0,21,16.80
+RV0152,3,4 pieces, Vtc , Use ,1,50,40.00
+RV0168,1, 3 ,VTC,tres use, Non ,34,27.20
+RV0284,4,2 pieces,VTC,tres use, Non ,35,28.00
+RV0293,4 reglages,1,CARGO, Use ,oui,32,25.60
+RV0393,2 reglages, 0 ,VILLE,bon,non,13,10.40
+RV0380,0,0 pieces, Ville ,USE,oui,8,6.40
+RV0120,5 reglages, 0 , Vtc ,USE,1,28,22.40
+RV0119,3 reglages,3 pieces,VILLE, Use ,0,31,24.80
+RV0307,1,0 pieces,CARGO, Bon , OUI ,20,16.00
+RV0325,0,1, Vtc ,tres use,non,16,12.80
+RV0312,1,1 pieces,ville,tres use, Non ,27,21.60
+RV0419,2 reglages,2,cargo,bon,non,30,24.00
+RV0320,1,1 pieces, Cargo , Tres Use ,non,26,20.80
+RV0104, 3 , 2 , Vtc , Bon ,non,31,24.80
+RV0418,?,3 pieces,vtc,use,non,25,20.00
+RV0172, 0 ,2,ville,use, Non ,19,15.20
+RV0379,NR,4 pieces, Ville ,USE,0,28,22.40
+RV0308,5 reglages, 0 , Vtc ,use,0,27,21.60
+RV0455, 3 ,2, Ville , Bon , OUI ,36,28.80
+RV0254,5 reglages, 2 ,VILLE,BON, Non ,24,19.20
+RV0371, 2 , 0 , Vtc ,USE, Non ,12,9.60
+RV0122, 2 ,0,ville,bon,0,14,11.20
+RV0409,5,1 pieces,ville,tres use, Non ,34,27.20
+RV0438, 1 , 3 ,vtc,USE,non,31,24.80
+RV0125,1 reglages,0,ville,bon,non,7,5.60
+RV0207, 1 ,2,VTC,BON,oui,29,23.20
+RV0130, 5 , 1 ,ville, Tres Use ,0,27,21.60
+RV0321, 1 , 2 ,ville, Bon , OUI ,31,24.80
+RV0099, 0 ,2,VTC, Bon ,0,19,15.20
+RV0187,3, 3 ,VILLE, Bon , Non ,21,16.80
+RV0431,3, 1 ,ville,BON, Non ,19,15.20
+RV0279,2 reglages,0 pieces,VTC, Use ,non,18,14.40
+RV0018,4, 4 , Vtc , Tres Use ,non,43,34.40
+RV0285,0 reglages, 0 ,cargo, Use ,1,22,17.60
+RV0364,5 reglages,2 pieces, Ville ,TRES USE,0,28,22.40
+RV0274,5,3 pieces,VTC,use,non,41,32.80
+RV0400,2,0 pieces,VILLE, Tres Use ,0,22,17.60
+RV0072,4,1 pieces,CARGO,use,1,37,29.60
+RV0456,2,3, Ville ,use, Non ,28,22.40
+RV0324,1 reglages, 3 , Cargo ,, Non ,31,24.80
+RV0054,5,NR,vtc, Tres Use ,0,49,39.20
+RV0333,5, 1 ,cargo, Use ,non,40,32.00
+RV0310,3 reglages,1 pieces,ville, Tres Use ,0,27,21.60
+RV0135, 2 ,2,VILLE,bon,oui,33,26.40
+RV0429,3,2, Cargo ,tres use, Non ,39,31.20
+RV0064, 0 , 0 ,VILLE, Use ,0,5,4.00
+RV0241, 5 ,?, Cargo ,bon,non,39,31.20
+RV0439, 4 , 1 ,ville,use, OUI ,28,22.40
+RV0452,5,0,VILLE,bon,0,23,18.40
+RV0093,2, 0 ,VILLE,tres use,1,27,21.60
+RV0121,?,0, Ville ,bon,oui,7,5.60
+RV0300,0 reglages, 0 , Ville , Use , Non ,12,9.60
+RV0473,1,0, Vtc , Use ,oui,24,19.20
+RV0013,0,3 pieces,VILLE,BON,0,16,12.80
+RV0420,3 reglages,1 pieces,VTC,tres use,0,34,27.20
+RV0446,5, 1 ,VILLE,use, OUI ,31,24.80
+RV0162,1 reglages, 2 , Ville , Use , Non ,15,12.00
+RV0248,0 reglages,0 pieces,VTC,USE,oui,20,16.00
+RV0181,4,0,cargo,bon,oui,28,22.40
+RV0085,4,3 pieces,VILLE,TRES USE, Non ,29,23.20
+RV0406,2,3, Ville ,tres use,0,30,24.00
+RV0295,5, 2 ,VILLE, Bon ,1,42,33.60
+RV0087,5, 2 ,VTC,TRES USE,non,38,30.40
+RV0053, 2 ,0,ville,USE, Non ,23,18.40
+RV0161,5, 2 ,CARGO,tres use, Non ,47,37.60
+RV0136, 2 ,1 pieces,vtc, Bon , Non ,22,17.60
+RV0460,?,4,ville, Bon ,oui,47,37.60
+RV0096,1,4,ville,bon, Non ,28,22.40
+RV0048, 4 ,4 pieces,vtc,use,non,36,28.80
+RV0283,2,2, Ville , Use , Non ,23,18.40
+RV0297, 1 ,1 pieces,VILLE,BON,non,8,6.40
+RV0354,5,1,VILLE,BON,non,27,21.60
+RV0360,2 reglages,0,VTC,bon, OUI ,21,16.80
+RV0083,1,0,ville, Bon , OUI ,11,8.80
+RV0219,NR,2,ville, Bon ,0,26,20.80
+RV0114,5 reglages,3 pieces,vtc,use, OUI ,49,39.20
+RV0234, 5 ,1 pieces, Vtc ,BON,non,22,17.60
+RV0402, 4 ,3, Ville , Bon , Non ,30,24.00
+RV0347,0,2 pieces,CARGO,use,0,23,18.40
+RV0475,5, 3 ,vtc,bon,0,36,28.80
+RV0215,5 reglages,3 pieces,VILLE, Bon ,oui,40,32.00
+RV0030,2 reglages,0, Ville ,USE, OUI ,28,22.40
+RV0100, 5 , 1 ,vtc,tres use,oui,36,28.80
+RV0145,3 reglages,0 pieces,VTC,use, Non ,16,12.80
+RV0453, 1 ,1 pieces,ville, Bon ,1,24,19.20
+RV0074,2,0 pieces, Ville ,BON,1,16,12.80
+RV0288, 3 ,1 pieces, Ville , Bon ,1,25,20.00
+RV0465,2 reglages,3,ville,TRES USE,non,30,24.00
+RV0430,4,1,ville, Use , Non ,29,23.20
+RV0202,3,1,VILLE,bon,non,17,13.60
+RV0270, 4 ,NR,vtc,USE, OUI ,27,21.60
+RV0186, 5 ,1,VILLE, Tres Use ,1,38,30.40
+RV0281, 1 ,0 pieces, Cargo ,bon,0,13,10.40
+RV0301,4 reglages,3,ville,TRES USE,0,34,27.20
+RV0459,5,1, Ville ,tres use, OUI ,40,32.00
+RV0075, 3 ,2,vtc, Use , Non ,24,19.20
+RV0126, 0 ,1, Ville ,BON,1,15,12.00
+RV0014, 1 , 2 ,VILLE, Tres Use ,non,24,19.20
+RV0221,4 reglages, 1 , Vtc ,TRES USE,0,40,32.00
+RV0052,3 reglages,3, Ville ,bon,1,39,31.20
+RV0338,4 reglages, 0 , Vtc ,BON,0,24,19.20
+RV0078,0 reglages,1,VTC,use,non,19,15.20
+RV0021, 2 , 4 , Vtc , Use ,1,42,33.60
+RV0179,3,0 pieces,VILLE,use, Non ,22,17.60
+RV0383,5 reglages, 3 ,ville,bon,oui,53,42.40
+RV0209,2 reglages,0, Cargo ,BON,1,30,24.00
