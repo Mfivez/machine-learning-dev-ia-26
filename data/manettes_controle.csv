@@ -1,0 +1,613 @@
+id_manette,decalage_x,decalage_y,temps_retour,type_capteur,a_revoir,destination_finale
+M0123,0.81 mm,-0.01, 73 , Hall ,1,banc_reparation
+M0075,-0.63," -0,86 ",79, Hall ,1,banc_reparation
+M0417,0.04 mm,NR, 76 , Hall ,0,stock
+M0343,-0.48," -0,29 ", 60 , Potentiometre ,0,stock
+M0262," 0,40 ",-0.67 mm,62 ms, Hall ,1,banc_reparation
+M0309," 0,20 "," 1,56 ", 100 ,hall,1,banc_reparation
+M0290," 1,23 "," -0,25 ",75, Potentiometre ,1,banc_reparation
+M0026,-0.36," 0,47 ", 34 ,hall,0,stock
+M0110,0.46,0.44,112, Potentiometre ,0,stock
+M0327,-0.43 mm,-0.28 mm,?,potentiometre,0,stock
+M0117,-0.72," 0,65 ", 87 ,hall,1,banc_reparation
+M0504," -0,03 ",-0.73,67,hall,1,banc_reparation
+M0520,-0.44,-1.51,86,potentiometre,1,banc_reparation
+M0532,0.44,-0.82,74 ms,POTENTIOMETRE,1,banc_reparation
+M0217,-1.24,-0.23 mm,59 ms, Potentiometre ,1,banc_reparation
+M0591,-0.06 mm,0.26, 44 ,hall,0,stock
+M0488,-0.10 mm,NR,102 ms, Hall ,0,stock
+M0314," 0,66 ",-0.19 mm, 82 ,hall,0,stock
+M0483," 1,48 ",-0.25, 59 ,HALL,1,banc_reparation
+M0303,NR," -0,01 ", 82 ,potentiometre,0,stock
+M0266,0.61," -0,46 ",45,hall,1,banc_reparation
+M0310,-0.27," -0,08 ", 66 ,hall,0,stock
+M0439,?,-0.76 mm,60,HALL,1,banc_reparation
+M0462," -0,11 ",-0.61,38, Potentiometre ,0,stock
+M0011,0.35 mm,-0.31,NR,POTENTIOMETRE,0,stock
+M0466,-0.88,-1.29,85 ms,hall,1,banc_reparation
+M0597,-0.71,0.10, 48 ,HALL,1,banc_reparation
+M0380,0.40 mm," -0,12 ",93 ms,NR,0,stock
+M0316,0.17," -0,54 ",95 ms,potentiometre,0,stock
+M0091,-0.43 mm,1.44, 73 , Potentiometre ,1,banc_reparation
+M0306," -0,36 ",-0.15 mm,104,,0,stock
+M0594," 0,12 "," -0,07 ", 101 , Potentiometre ,0,stock
+M0540,0.37 mm," 0,36 ",52 ms,HALL,0,stock
+M0065,-1.40 mm,0.22,84,potentiometre,1,banc_reparation
+M0568,0.57 mm,1.16 mm,88 ms,POTENTIOMETRE,1,banc_reparation
+M0478,-0.13 mm,0.14,72 ms,HALL,0,stock
+M0054,-0.06,-0.09, 79 ,HALL,0,stock
+M0087," -0,59 ",0.03,NR,hall,0,stock
+M0229,0.18," -0,07 ", 91 ,HALL,0,stock
+M0459,0.06,-0.00 mm,126,potentiometre,1,banc_reparation
+M0559," 0,23 "," -0,25 ", 48 ,hall,0,stock
+M0428,0.75,NR, 68 ,HALL,1,banc_reparation
+M0393," 0,18 ",-0.29, 112 ,hall,1,banc_reparation
+M0241,1.00 mm,-0.07,?, Potentiometre ,1,banc_reparation
+M0318,0.18,0.20 mm,114, Potentiometre ,1,banc_reparation
+M0064,-1.18 mm,-1.01,28,POTENTIOMETRE,1,banc_reparation
+M0375,0.52 mm,0.25, 76 ,HALL,0,stock
+M0012," -0,35 ",-0.20 mm,113 ms, Potentiometre ,1,banc_reparation
+M0410,-0.92 mm,1.13 mm, 68 ,hall,1,banc_reparation
+M0113,0.06 mm," 1,63 ",64, Potentiometre ,1,banc_reparation
+M0068," 0,11 ",0.38 mm,107, Potentiometre ,0,stock
+M0475," 0,28 ",0.12 mm,NR, Potentiometre ,1,banc_reparation
+M0387,0.35,0.73 mm,91, Potentiometre ,0,stock
+M0333,?,-1.00 mm,, Potentiometre ,1,banc_reparation
+M0579," 0,85 ",NR,83 ms, Hall ,1,banc_reparation
+M0485," 0,80 ",1.09, 95 ,hall,1,banc_reparation
+M0291,0.28,0.15 mm,53 ms, Hall ,0,stock
+M0600,0.11,0.45,102 ms, Potentiometre ,0,stock
+M0412,0.69,-0.00 mm,, Potentiometre ,0,stock
+M0202,0.03 mm," 0,56 ",69, Potentiometre ,0,stock
+M0535,-0.52," 0,23 ",118, Potentiometre ,0,stock
+M0396," -0,31 "," -0,36 ",53,?,0,stock
+M0299,0.72," -0,15 ", 69 ,potentiometre,0,stock
+M0407,-0.33," 0,16 ",56,potentiometre,0,stock
+M0129,-0.37,0.04,87 ms, Potentiometre ,0,stock
+M0090,-0.11," 0,65 ",106, Hall ,0,stock
+M0234," -0,60 ",0.63,50,POTENTIOMETRE,0,stock
+M0355," 0,27 "," 0,48 ",103 ms,potentiometre,0,stock
+M0082," -0,04 ",-0.41, 77 ,POTENTIOMETRE,0,stock
+M0109,0.01 mm," -0,35 ", 47 ,HALL,0,stock
+M0465," 1,08 ",-1.06 mm,89 ms,potentiometre,1,banc_reparation
+M0573," -0,00 "," -0,05 ", 112 ,potentiometre,0,stock
+M0212," 0,28 ",0.15,64 ms,hall,0,stock
+M0498,-0.77,0.28, 116 ,potentiometre,1,banc_reparation
+M0337,0.39 mm,0.17 mm,118, Potentiometre ,1,banc_reparation
+M0311," 0,14 ",0.17 mm,103,POTENTIOMETRE,0,stock
+M0566,0.62,1.35 mm, 95 ,HALL,1,banc_reparation
+M0264," -0,87 ",-0.02 mm, 150 , Potentiometre ,1,banc_reparation
+M0551,?,-0.34 mm, 98 ,hall,1,banc_reparation
+M0545," 0,46 ",-0.33,63, Hall ,1,banc_reparation
+M0394,0.04," 0,49 ",85, Potentiometre ,0,stock
+M0053,0.65 mm," 0,58 ", 97 ,POTENTIOMETRE,0,stock
+M0334," 0,05 ",-0.37 mm,109,hall,0,stock
+M0489," 0,33 "," -0,77 ", 94 , Potentiometre ,1,banc_reparation
+M0367,0.42,0.02,67, Hall ,0,stock
+M0302,0.03,0.17 mm, 73 , Hall ,0,stock
+M0406,0.79 mm,0.26,76, Potentiometre ,1,banc_reparation
+M0213,-0.40 mm," 0,14 ",78 ms, Potentiometre ,0,stock
+M0169," -0,42 ",0.20,104 ms,potentiometre,0,stock
+M0312,-0.33 mm," -0,68 ", 65 ,HALL,1,banc_reparation
+M0571," -0,93 "," -0,58 ",83 ms, Potentiometre ,1,banc_reparation
+M0526,-0.09 mm," 0,31 ",NR,HALL,0,stock
+M0580,-0.28 mm,-0.23,62 ms, Hall ,0,stock
+M0183,0.17 mm,-1.09,82 ms,potentiometre,1,banc_reparation
+M0373,0.79,-1.12, 75 ,POTENTIOMETRE,1,banc_reparation
+M0269,0.07 mm,0.07,77 ms, Potentiometre ,0,stock
+M0376,-0.84,0.94 mm,100 ms,POTENTIOMETRE,1,banc_reparation
+M0076,0.09 mm,1.31 mm,28 ms,NR,1,banc_reparation
+M0587,-0.51 mm,-0.01 mm, 79 , Potentiometre ,0,stock
+M0525," 0,28 ",-1.19 mm,88 ms,HALL,1,banc_reparation
+M0027," 0,71 "," 0,50 ",57 ms,hall,1,banc_reparation
+M0518," 0,21 ",-0.67, 116 ,POTENTIOMETRE,1,banc_reparation
+M0522,-0.38 mm,-0.14,86 ms, Hall ,0,stock
+M0453,0.15 mm,0.03 mm,64,POTENTIOMETRE,0,stock
+M0238,-0.23,NR,82 ms,NR,0,stock
+M0542,-0.01 mm,0.56 mm,52,hall,1,banc_reparation
+M0424," -0,18 ",,89,HALL,1,banc_reparation
+M0224,-0.64,0.09 mm, 79 ,POTENTIOMETRE,0,stock
+M0326,-0.67," 1,29 ",118,POTENTIOMETRE,1,banc_reparation
+M0286,NR," -0,07 ",67 ms, Potentiometre ,0,stock
+M0265,-0.02 mm," 0,43 ",99 ms,POTENTIOMETRE,0,stock
+M0081,0.20 mm," -0,27 ",78 ms,HALL,0,stock
+M0214,-0.38," 0,44 ",57 ms,hall,0,stock
+M0541,0.55 mm,-0.38,60,HALL,1,banc_reparation
+M0039,-0.49," -0,72 ",126, Potentiometre ,1,banc_reparation
+M0193,0.21 mm," 0,34 ",94 ms,POTENTIOMETRE,0,stock
+M0226," -0,87 ",-0.02, 103 ,hall,1,banc_reparation
+M0219,," -0,52 ", 100 ,potentiometre,0,stock
+M0497,0.03,0.46,80,HALL,0,stock
+M0061,0.20 mm,0.54 mm,77 ms,POTENTIOMETRE,0,stock
+M0584," -0,32 ",-0.19,94,POTENTIOMETRE,0,stock
+M0481," -0,31 ",-0.51 mm, 69 , Hall ,1,banc_reparation
+M0544," 0,51 "," -0,16 ",81, Hall ,0,stock
+M0144," -0,54 ",0.67 mm,106, Potentiometre ,0,stock
+M0209,-0.13 mm," 0,16 ",81, Hall ,0,stock
+M0404,-0.74 mm,-0.79, 58 , Hall ,1,banc_reparation
+M0352," -0,84 "," 0,27 ",89, Hall ,1,banc_reparation
+M0170," 0,74 "," 0,20 ",113,POTENTIOMETRE,1,banc_reparation
+M0146," -0,14 "," -0,06 ", 84 ,potentiometre,0,stock
+M0221,-0.61,-0.20 mm,80 ms,?,0,stock
+M0348,0.21 mm," -0,33 ", 73 , Potentiometre ,0,stock
+M0178,-0.11 mm,0.03, 90 ,hall,0,stock
+M0057,-0.01 mm,0.05,59,POTENTIOMETRE,0,stock
+M0322,-0.00,0.11 mm,100 ms,POTENTIOMETRE,0,stock
+M0018,-0.68 mm,-0.13,93 ms,hall,1,banc_reparation
+M0549,0.97 mm,1.17 mm, 56 ,HALL,1,banc_reparation
+M0435," -1,02 "," 0,36 ", 83 , Potentiometre ,1,banc_reparation
+M0125,0.01," 0,41 ",57 ms,POTENTIOMETRE,0,stock
+M0552," 0,80 ",-1.00, 52 ,HALL,1,banc_reparation
+M0222,0.87 mm," 0,83 ", 102 , Hall ,1,banc_reparation
+M0105,-0.07 mm," 0,41 ", 109 ,POTENTIOMETRE,1,banc_reparation
+M0321,-0.02 mm," 0,19 ",72 ms, Hall ,0,stock
+M0182," -0,38 ",0.15 mm,89,hall,0,stock
+M0005,-0.09 mm," -0,71 ",28, Potentiometre ,0,stock
+M0284,-0.08 mm," 0,03 ",60,hall,0,stock
+M0092,-0.40 mm,-1.18,62,hall,1,banc_reparation
+M0425,-0.00,0.11 mm,?, Hall ,0,stock
+M0593,-0.02 mm,-0.21 mm,83 ms,HALL,0,stock
+M0045,0.81," -0,14 ",NR,potentiometre,0,stock
+M0160," 0,12 "," 0,52 ",91 ms, Potentiometre ,0,stock
+M0397,0.07,0.85,NR,HALL,1,banc_reparation
+M0263," -0,69 ",-0.31, 134 , Potentiometre ,1,banc_reparation
+M0377," -0,01 ",NR,81 ms,HALL,0,stock
+M0313," 1,21 ",0.65 mm,72 ms,hall,1,banc_reparation
+M0208,-0.25 mm,0.18 mm,77, Hall ,0,stock
+M0458," -0,21 ",0.29,67 ms,potentiometre,0,stock
+M0378,-0.24 mm,?,60 ms, Potentiometre ,0,stock
+M0292," -0,49 "," -0,37 ", 64 , Hall ,1,banc_reparation
+M0246," 0,37 ",-1.22, 75 ,,1,banc_reparation
+M0247,-0.15,-0.22 mm,101,hall,0,stock
+M0372," 0,66 ",0.80 mm,110, Potentiometre ,1,banc_reparation
+M0044,-0.65 mm,-0.37 mm,62,hall,1,banc_reparation
+M0304," -0,33 "," -0,64 ", 58 , Potentiometre ,0,stock
+M0028,0.07,0.15,60 ms,HALL,0,stock
+M0102,-0.83,-0.00 mm,94, Potentiometre ,0,stock
+M0015,0.11,-0.10 mm,73 ms, Hall ,0,stock
+M0058,0.13 mm," -0,46 ", 65 , Potentiometre ,0,stock
+M0596," 0,75 ",-0.44,88 ms,POTENTIOMETRE,0,stock
+M0083,-0.61,-0.40,78 ms,POTENTIOMETRE,0,stock
+M0289,-0.20 mm," -0,05 ",74 ms,HALL,0,stock
+M0423," -0,14 "," 0,00 ", 69 , Hall ,0,stock
+M0565," -0,74 ",-0.59,60 ms, Potentiometre ,1,banc_reparation
+M0452," -0,23 ",-0.78 mm,80 ms,hall,1,banc_reparation
+M0456,," -0,36 ",59 ms,potentiometre,0,stock
+M0258," -0,59 "," -0,12 ",83 ms,HALL,0,stock
+M0173,?,0.35,74 ms,POTENTIOMETRE,0,stock
+M0487," -0,97 ",1.17,63 ms,hall,1,banc_reparation
+M0288,0.30 mm,-1.32 mm,96,potentiometre,1,banc_reparation
+M0132,-0.25 mm," -0,51 ",112 ms,hall,0,stock
+M0583,-0.39 mm,0.47 mm,39, Hall ,0,stock
+M0002,0.01,0.13 mm,79,POTENTIOMETRE,0,stock
+M0537," -0,49 ",-0.38 mm,63 ms, Hall ,1,banc_reparation
+M0014,-0.53 mm,0.11,51,HALL,0,stock
+M0085," 0,07 ",-0.22 mm,61,potentiometre,0,stock
+M0006,0.61,0.18 mm,104,POTENTIOMETRE,0,stock
+M0055,-0.11 mm,0.28,54,HALL,0,stock
+M0479,-1.09,-0.73,95,POTENTIOMETRE,1,banc_reparation
+M0187,-0.26,0.31 mm, 64 ,,0,stock
+M0364," 0,72 ",-0.73 mm,105,hall,1,banc_reparation
+M0593,-0.02 mm,-0.21 mm,83 ms,HALL,0,stock
+M0512,?," 0,55 ", 106 ,hall,0,stock
+M0203,0.33," -0,10 ",36, Hall ,0,stock
+M0136," 1,04 ",0.53 mm,90 ms, Potentiometre ,1,banc_reparation
+M0186," 0,09 "," -0,35 ",52 ms, Hall ,0,stock
+M0431," -0,08 ",-0.64,83,POTENTIOMETRE,0,stock
+M0078,NR,?, 36 ,hall,1,banc_reparation
+M0305," 0,07 ",1.22 mm, 61 ,hall,1,banc_reparation
+M0329," -0,05 "," 0,16 ",85,POTENTIOMETRE,0,stock
+M0598,-0.15 mm,-0.02,94 ms, Hall ,0,stock
+M0308,0.07 mm,-0.10, 71 ,HALL,0,stock
+M0177,0.77 mm," 1,07 ",107,POTENTIOMETRE,1,banc_reparation
+M0561," 0,48 ",0.44, 78 ,HALL,1,banc_reparation
+M0276," -0,02 "," -0,73 ",82,hall,1,banc_reparation
+M0237,0.30 mm,0.04,110 ms,POTENTIOMETRE,1,banc_reparation
+M0370,-0.11 mm,0.15,94,HALL,0,stock
+M0528,-0.59 mm,1.23,89,HALL,1,banc_reparation
+M0290," 1,23 "," -0,25 ",75, Potentiometre ,1,banc_reparation
+M0366," 0,10 "," 0,07 ",105 ms, Hall ,0,stock
+M0111," 0,31 ",0.03,60,hall,0,stock
+M0253,0.00 mm," 0,21 ",70,POTENTIOMETRE,0,stock
+M0381,0.53," 0,19 ",69,POTENTIOMETRE,0,stock
+M0131," 0,71 "," -1,23 ", 104 , Hall ,1,banc_reparation
+M0047,0.61 mm,-1.51, 77 , Hall ,1,banc_reparation
+M0130," -0,59 "," 0,45 ",54,POTENTIOMETRE,1,banc_reparation
+M0460,0.13 mm,0.05,74 ms, Potentiometre ,0,stock
+M0196,-1.37,0.81 mm,111,POTENTIOMETRE,1,banc_reparation
+M0034," 0,07 "," -0,08 ", 71 ,HALL,0,stock
+M0486,0.42 mm," -0,06 ",75, Potentiometre ,0,stock
+M0157,0.16 mm,-0.08 mm,123 ms, Potentiometre ,1,banc_reparation
+M0161,0.38 mm,0.34 mm, 70 ,hall,0,stock
+M0115," -0,30 ",0.96 mm,28,POTENTIOMETRE,0,stock
+M0317," 0,40 "," 0,58 ",NR,HALL,1,banc_reparation
+M0162,-0.21 mm," -0,56 ",85 ms,hall,1,banc_reparation
+M0368,-0.04,-0.37,59,potentiometre,0,stock
+M0070," 0,20 ",-0.63,42 ms,potentiometre,0,stock
+M0446,-0.39 mm,0.69 mm, 105 ,potentiometre,1,banc_reparation
+M0356,-0.57 mm," 0,35 ",49,HALL,1,banc_reparation
+M0390,-0.54,1.34, 91 ,potentiometre,1,banc_reparation
+M0126,0.21 mm," -0,13 ",97 ms,potentiometre,0,stock
+M0190,-0.06 mm,NR, 104 ,HALL,0,stock
+M0413,0.63 mm," -0,36 ",142, Hall ,1,banc_reparation
+M0017," -0,10 ",-0.10 mm,87, Hall ,0,stock
+M0564," 0,38 ",NR,79 ms,HALL,0,stock
+M0382," 0,18 ",-0.05 mm, 76 , Hall ,0,stock
+M0180,-0.42 mm,-0.59 mm,79 ms, Hall ,1,banc_reparation
+M0320,0.10 mm,-0.07, 82 ,POTENTIOMETRE,0,stock
+M0072,1.03 mm," -0,68 ",94 ms,hall,1,banc_reparation
+M0359," -0,23 "," -0,63 ",90 ms,NR,0,stock
+M0497,0.03,0.46,80,HALL,0,stock
+M0527,1.48," -0,18 ",118 ms,POTENTIOMETRE,1,banc_reparation
+M0103,-1.12 mm," -0,86 ",89 ms, Hall ,1,banc_reparation
+M0167,-0.06 mm," -0,13 ",51,HALL,0,stock
+M0386," 0,45 "," 0,13 ",28,HALL,0,stock
+M0242,0.22," 0,28 ",82 ms, Potentiometre ,0,stock
+M0576,-0.51," 0,05 ",94 ms,POTENTIOMETRE,0,stock
+M0449," -0,24 ",-0.31,91 ms,,0,stock
+M0548,-0.12,0.33 mm,67,potentiometre,0,stock
+M0464,-0.57," 0,09 ",55 ms, Hall ,1,banc_reparation
+M0259," -0,19 ",-0.40 mm, 122 , Potentiometre ,1,banc_reparation
+M0185,0.34 mm," 0,41 ",39 ms,HALL,1,banc_reparation
+M0547,-0.88 mm,-1.08 mm, 70 ,HALL,1,banc_reparation
+M0507,0.56," 0,63 ",58,POTENTIOMETRE,0,stock
+M0339," -0,39 "," 0,10 ", 82 , Hall ,0,stock
+M0436,?," 0,36 ", 90 ,hall,0,stock
+M0401," 0,45 "," 0,61 ",, Hall ,0,stock
+M0506,-0.27,-0.51,75,POTENTIOMETRE,0,stock
+M0385,0.06," -0,07 ",91 ms, Potentiometre ,0,stock
+M0338,0.19 mm,-0.02 mm,76 ms, Hall ,0,stock
+M0440,0.21,0.87, 98 ,HALL,1,banc_reparation
+M0395," 0,11 "," -0,06 ",94,?,0,stock
+M0207,0.13," -0,80 ",55,hall,1,banc_reparation
+M0514,-0.77 mm," -0,17 ",89,POTENTIOMETRE,0,stock
+M0042,0.71," 0,20 ",49 ms,HALL,1,banc_reparation
+M0492,-0.23,0.28 mm, 64 ,POTENTIOMETRE,0,stock
+M0274,-0.49," -1,04 ",79,potentiometre,1,banc_reparation
+M0128," 0,99 "," -0,24 ",83 ms,potentiometre,1,banc_reparation
+M0438,-0.07,0.23 mm, 98 , Potentiometre ,0,stock
+M0550," -1,03 "," -1,11 ", 67 , Hall ,1,banc_reparation
+M0151,0.16 mm,-0.77,91, Hall ,1,banc_reparation
+M0581,,-0.47,42,POTENTIOMETRE,0,stock
+M0280,-0.68 mm," 0,54 ",77,POTENTIOMETRE,1,banc_reparation
+M0505,-0.64," 0,51 ",36,hall,1,banc_reparation
+M0342,-0.07 mm," -0,13 ",75 ms, Potentiometre ,0,stock
+M0101," -0,59 ",,95 ms,hall,0,stock
+M0156,-0.14,-1.10,?, Potentiometre ,1,banc_reparation
+M0585,-0.19," -1,23 ",46,HALL,1,banc_reparation
+M0007," -1,12 ",1.05 mm,33 ms,hall,1,banc_reparation
+M0121,-0.37 mm,-0.51 mm, 111 , Potentiometre ,1,banc_reparation
+M0210,-0.35 mm,0.14 mm, 95 ,potentiometre,0,stock
+M0471,-0.09,0.03,83,HALL,0,stock
+M0432,-0.31,0.15 mm,92 ms,potentiometre,0,stock
+M0275,-1.15,-0.10 mm,78 ms,potentiometre,1,banc_reparation
+M0534," 0,23 ",0.11 mm, 81 ,HALL,0,stock
+M0166," -0,60 ",0.05,98,HALL,0,stock
+M0341,0.24 mm,NR,?,HALL,1,banc_reparation
+M0099,-0.06," -0,23 ",,potentiometre,0,stock
+M0398," 0,25 "," 0,12 ",53, Potentiometre ,0,stock
+M0510," 0,84 ",-0.16,88,HALL,1,banc_reparation
+M0267,0.13,-0.01 mm,28,hall,0,stock
+M0363,0.45,0.69,28 ms, Potentiometre ,1,banc_reparation
+M0399,NR," 0,04 ",50 ms,HALL,0,stock
+M0240," -0,34 ",0.39 mm,64 ms,potentiometre,0,stock
+M0069,-1.05,0.98 mm,93,HALL,1,banc_reparation
+M0491,0.09,-0.03, 85 ,hall,0,stock
+M0447,0.32 mm," -0,70 ",79,potentiometre,0,stock
+M0477," 0,30 ",-0.74, 89 , Hall ,1,banc_reparation
+M0141,0.52,0.59 mm,42,hall,1,banc_reparation
+M0324,0.46 mm," -0,56 ",115 ms,potentiometre,1,banc_reparation
+M0035,0.07 mm,0.04,57 ms, Hall ,0,stock
+M0231," -0,72 ",-0.86, 42 ,HALL,1,banc_reparation
+M0371," 0,09 ",0.41 mm,95, Potentiometre ,0,stock
+M0405,0.82 mm,-0.01 mm,95 ms,POTENTIOMETRE,1,banc_reparation
+M0374," 0,08 ",NR,82 ms,POTENTIOMETRE,0,stock
+M0199,0.05,0.03,83, Potentiometre ,0,stock
+M0455,-0.17 mm,-0.08, 115 ,hall,0,stock
+M0546,-0.14,0.32 mm,60 ms, Hall ,0,stock
+M0392,0.14 mm,-0.48,?,HALL,0,stock
+M0325,-0.62 mm,0.08 mm, 95 , Potentiometre ,0,stock
+M0273," 0,48 ",0.20, 60 , Potentiometre ,0,stock
+M0400,0.64 mm,0.41 mm,82, Potentiometre ,0,stock
+M0298,0.03," 0,21 ",NR,potentiometre,1,banc_reparation
+M0074,-0.74,0.40 mm, 104 ,potentiometre,1,banc_reparation
+M0013," 0,12 "," 0,04 ",97, Hall ,0,stock
+M0503,0.72,-0.16,66 ms,HALL,1,banc_reparation
+M0088,-0.34 mm,-0.12 mm,118,potentiometre,1,banc_reparation
+M0094,-0.10 mm," 0,01 ",81 ms, Potentiometre ,0,stock
+M0409,0.18 mm,0.21,?,POTENTIOMETRE,0,stock
+M0066," 0,25 "," 0,13 ", 56 , Potentiometre ,0,stock
+M0205,-0.46,NR,78 ms,hall,0,stock
+M0021,0.42 mm,0.72 mm,43,HALL,1,banc_reparation
+M0494," -0,71 ",1.15 mm,70, Hall ,1,banc_reparation
+M0349,0.93,0.19 mm,76 ms,HALL,1,banc_reparation
+M0484,0.04,0.45 mm,96 ms,hall,0,stock
+M0530,0.28,0.74,83,,0,stock
+M0389," 0,58 ",0.20 mm,89,potentiometre,0,stock
+M0095,-0.17 mm,0.49,, Hall ,0,stock
+M0261," -0,02 "," -0,24 ",77,hall,0,stock
+M0048,0.57 mm,-1.42,65 ms,potentiometre,1,banc_reparation
+M0281,-0.84 mm," 0,20 ", 69 ,HALL,1,banc_reparation
+M0445,-0.56,-0.82,63 ms,,1,banc_reparation
+M0020," 0,41 ",0.19, 101 ,NR,0,stock
+M0155," 0,16 "," -1,33 ",?,HALL,1,banc_reparation
+M0139," -0,39 "," 0,73 ",49 ms, Hall ,1,banc_reparation
+M0150,0.08 mm,-0.44 mm,85,hall,0,stock
+M0495," -0,65 ",0.07, 57 , Hall ,0,stock
+M0539," -0,39 ",-0.79,119,POTENTIOMETRE,1,banc_reparation
+M0553,-0.24 mm,-0.40,96 ms,HALL,0,stock
+M0254,-0.62 mm,0.04 mm,NR,potentiometre,0,stock
+M0181," 0,43 ",-1.07,106,hall,1,banc_reparation
+M0116," -0,49 ",-0.14, 86 ,POTENTIOMETRE,0,stock
+M0107,0.32 mm," -0,77 ",62 ms, Potentiometre ,0,stock
+M0529,0.64 mm,0.10, 47 ,POTENTIOMETRE,0,stock
+M0309," 0,20 "," 1,56 ", 100 ,hall,1,banc_reparation
+M0442,-0.48,-0.16, 121 ,HALL,1,banc_reparation
+M0024," 0,51 "," -0,62 ",81 ms,hall,1,banc_reparation
+M0192," 0,83 ",-0.08,28 ms, Hall ,1,banc_reparation
+M0122," -0,78 ",?,68, Potentiometre ,0,stock
+M0079,0.57 mm,0.30 mm, 74 ,potentiometre,0,stock
+M0451,-1.11 mm,-0.51,94,HALL,1,banc_reparation
+M0038,NR,1.13, 85 , Potentiometre ,1,banc_reparation
+M0433,0.03 mm," 0,06 ",83 ms,NR,0,stock
+M0033,-0.53,-0.01 mm, 93 , Potentiometre ,0,stock
+M0285," 0,09 ",0.87 mm,98,HALL,1,banc_reparation
+M0114," 0,25 "," -0,97 ",61 ms, Hall ,1,banc_reparation
+M0463,-0.09 mm,-1.11, 28 , Potentiometre ,1,banc_reparation
+M0414,NR,-0.62 mm,127 ms,POTENTIOMETRE,1,banc_reparation
+M0165,-0.63,-0.29 mm, 91 ,POTENTIOMETRE,0,stock
+M0590,-0.10," 0,22 ",99, Hall ,0,stock
+M0283,0.63 mm,NR,85 ms,POTENTIOMETRE,0,stock
+M0531,-1.41 mm,-0.30,62 ms,hall,1,banc_reparation
+M0080,1.22 mm,0.32,96,hall,1,banc_reparation
+M0533,-0.02 mm,-0.83,99 ms, Potentiometre ,1,banc_reparation
+M0558," 0,30 ",,81 ms,POTENTIOMETRE,0,stock
+M0249,0.65,0.53, 92 ,hall,1,banc_reparation
+M0556,0.60 mm," -0,55 ",118,NR,1,banc_reparation
+M0200,-0.09 mm,0.27 mm,74,POTENTIOMETRE,0,stock
+M0476,0.41," 0,46 ", 92 ,POTENTIOMETRE,0,stock
+M0570," 0,34 ",0.10 mm,72 ms,POTENTIOMETRE,0,stock
+M0255,-0.51 mm," -0,14 ",102,POTENTIOMETRE,0,stock
+M0124,0.51 mm," -0,36 ", 91 , Hall ,1,banc_reparation
+M0056,-0.00,-0.36 mm, 96 ,potentiometre,0,stock
+M0100," -0,30 "," -0,40 ",?,HALL,1,banc_reparation
+M0175," 0,06 ",0.16 mm,43 ms,hall,0,stock
+M0025,0.15," -0,06 ", 63 , Potentiometre ,0,stock
+M0524," -0,33 ",,63 ms, Potentiometre ,0,stock
+M0450," 0,66 "," 1,02 ",53, Potentiometre ,1,banc_reparation
+M0158,-1.07 mm," -0,65 ", 90 , Potentiometre ,1,banc_reparation
+M0112,0.16 mm,-0.07,64 ms,HALL,0,stock
+M0233,0.13 mm,0.43, 58 ,HALL,0,stock
+M0521," -0,44 ",1.56, 88 ,HALL,1,banc_reparation
+M0062,1.15 mm,-1.00 mm, 105 ,HALL,1,banc_reparation
+M0319,-0.12 mm," -0,04 ", 53 ,POTENTIOMETRE,0,stock
+M0415,-0.24 mm,-0.74 mm,?,POTENTIOMETRE,0,stock
+M0470," 0,32 "," 0,69 ",65 ms,potentiometre,0,stock
+M0555," 0,06 "," -0,78 ",87,potentiometre,0,stock
+M0493,0.35," -0,30 ", 66 ,?,0,stock
+M0029," -0,73 ",-0.24,153,hall,1,banc_reparation
+M0077,-0.18," 0,19 ", 28 , Hall ,0,stock
+M0225,0.28 mm," 0,14 ", 47 , Hall ,0,stock
+M0108," 1,49 ",0.01,103,POTENTIOMETRE,1,banc_reparation
+M0461,0.50," -0,40 ",81, Potentiometre ,0,stock
+M0575,-0.45 mm,-0.20 mm,33 ms, Potentiometre ,0,stock
+M0030,0.10 mm,0.44 mm,28 ms,hall,0,stock
+M0419," 1,01 "," -0,39 ", 77 ,POTENTIOMETRE,1,banc_reparation
+M0120," -0,22 "," -0,32 ", 101 , Hall ,0,stock
+M0340,0.18 mm,0.53 mm, 115 ,POTENTIOMETRE,0,stock
+M0574,NR,0.24 mm,70 ms,hall,0,stock
+M0467," -0,54 ",0.57,64,POTENTIOMETRE,0,stock
+M0022," -0,18 "," -0,34 ", 62 ,HALL,0,stock
+M0071,-0.04 mm," 0,06 ",75,,0,stock
+M0362,0.12,-1.55, 110 ,POTENTIOMETRE,1,banc_reparation
+M0557,0.23 mm," -0,42 ", 82 ,hall,0,stock
+M0293," -0,38 ",0.67 mm, 77 ,hall,1,banc_reparation
+M0195," -0,17 "," 0,06 ",44,,0,stock
+M0084,-0.34 mm,-0.28 mm,78,potentiometre,0,stock
+M0227,,-0.07,,hall,0,stock
+M0051," -0,20 "," -0,43 ",96,POTENTIOMETRE,0,stock
+M0282,0.26 mm,-0.11 mm,96,?,0,stock
+M0145,1.25," 0,81 ",80,hall,1,banc_reparation
+M0268," -0,27 "," 0,80 ", 86 ,potentiometre,0,stock
+M0562,-0.33," -0,43 ",60 ms,potentiometre,0,stock
+M0403,0.04,-0.13,79 ms,HALL,0,stock
+M0391,-0.17 mm," 0,49 ",,NR,0,stock
+M0330,-0.96," 0,69 ", 95 ,potentiometre,1,banc_reparation
+M0480,," -0,11 ",67,,0,stock
+M0563," -0,13 ",NR,101,HALL,0,stock
+M0143,-0.37 mm," -0,93 ", 90 ,POTENTIOMETRE,1,banc_reparation
+M0184,-0.13 mm,0.60,70 ms, Potentiometre ,0,stock
+M0323,0.16 mm," 0,01 ", 40 ,?,0,stock
+M0588," -0,79 ",-0.33 mm,84,POTENTIOMETRE,0,stock
+M0357,0.10 mm,0.13,66 ms,HALL,0,stock
+M0473,-0.15," 0,15 ", 92 , Hall ,0,stock
+M0599," -0,09 ",0.10, 82 ,hall,0,stock
+M0236," -0,29 ",-1.56 mm,56 ms,HALL,1,banc_reparation
+M0008,0.56 mm,0.27 mm, 103 ,potentiometre,0,stock
+M0037," -0,52 ",-0.22 mm, 95 , Hall ,0,stock
+M0331,-0.45,0.55,107,POTENTIOMETRE,0,stock
+M0350,0.11 mm,0.09,57 ms, Potentiometre ,0,stock
+M0315,-0.67,0.21 mm,77,hall,1,banc_reparation
+M0411,-0.08 mm," 0,18 ",94 ms,potentiometre,0,stock
+M0554,0.19,-0.06 mm,64, Hall ,0,stock
+M0379,0.14," 0,45 ",83 ms, Hall ,0,stock
+M0201," -0,74 "," 0,00 ",55,POTENTIOMETRE,0,stock
+M0502,-0.34 mm,0.10,69 ms, Potentiometre ,0,stock
+M0444,1.01 mm," 0,74 ",97,hall,1,banc_reparation
+M0197,1.07 mm," 0,19 ", 123 , Potentiometre ,1,banc_reparation
+M0365," 0,30 ",-0.20,96 ms,potentiometre,0,stock
+M0345," -0,62 "," -0,04 ",NR, Hall ,1,banc_reparation
+M0468," 0,15 ",0.14 mm, 78 ,HALL,0,stock
+M0582," 0,69 ",-0.32, 57 , Potentiometre ,0,stock
+M0204,-0.26 mm,?,85 ms, Potentiometre ,0,stock
+M0009,0.36 mm,-0.02 mm, 55 ,hall,0,stock
+M0211,0.41 mm," -0,21 ",34, Hall ,0,stock
+M0223,-0.35,0.37,94 ms, Potentiometre ,0,stock
+M0496," -0,83 ",-0.03,106,hall,1,banc_reparation
+M0067," 0,48 ",0.67 mm,76 ms,POTENTIOMETRE,0,stock
+M0457,-1.07," -0,79 ",102 ms, Potentiometre ,1,banc_reparation
+M0297,-0.36,-0.15 mm,,hall,0,stock
+M0239,-0.68 mm," 0,32 ",111 ms,potentiometre,0,stock
+M0153," -0,09 ",-0.07 mm, 101 ,potentiometre,0,stock
+M0278,1.43 mm," -0,20 ",76,HALL,1,banc_reparation
+M0172,1.34,0.83 mm,88 ms,potentiometre,1,banc_reparation
+M0508," 1,23 ",-0.78 mm,100 ms,potentiometre,1,banc_reparation
+M0140,0.14," 0,04 ", 67 ,POTENTIOMETRE,0,stock
+M0004,0.55 mm," 0,41 ", 54 , Hall ,0,stock
+M0586,0.19 mm,-0.09 mm, 106 , Hall ,0,stock
+M0043,-0.11," -0,40 ", 75 ,POTENTIOMETRE,0,stock
+M0332,-0.21,-0.27,66 ms, Hall ,0,stock
+M0500,1.42 mm,-0.34, 88 ,hall,1,banc_reparation
+M0501," -0,23 "," 0,36 ",91 ms,hall,0,stock
+M0383," 0,03 ",-0.15, 80 ,potentiometre,0,stock
+M0589," 0,51 ",-0.61 mm,68 ms,potentiometre,0,stock
+M0279,-0.58,0.56 mm,135,potentiometre,1,banc_reparation
+M0271,?," -0,03 ",49,hall,0,stock
+M0470," 0,32 "," 0,69 ",65 ms,potentiometre,0,stock
+M0482,-0.11,0.55 mm,104 ms,HALL,0,stock
+M0388," 0,22 "," -0,13 ",52 ms, Potentiometre ,0,stock
+M0218,-0.34 mm,,84, Hall ,0,stock
+M0215," 0,11 "," -0,54 ", 81 ,hall,0,stock
+M0102,-0.83,-0.00 mm,94, Potentiometre ,0,stock
+M0093,-0.01 mm,?, 65 ,potentiometre,0,stock
+M0127,0.49,-0.36, 67 , Potentiometre ,0,stock
+M0408,0.01 mm,0.56,97 ms,hall,0,stock
+M0031,0.33 mm,-0.17 mm,89,potentiometre,0,stock
+M0336," 0,11 "," 0,41 ",54,potentiometre,0,stock
+M0489," 0,33 "," -0,77 ", 94 , Potentiometre ,1,banc_reparation
+M0569,0.49 mm,-0.35, 72 ,HALL,0,stock
+M0104," -0,17 ",1.34 mm,34,HALL,1,banc_reparation
+M0003,0.20," -0,50 ", 125 ,potentiometre,1,banc_reparation
+M0538," 0,32 ",0.37,101,hall,0,stock
+M0188,0.49 mm,0.73,, Potentiometre ,1,banc_reparation
+M0134,-0.90 mm," 0,53 ",56 ms,HALL,1,banc_reparation
+M0041,-0.15 mm,-0.16,71,HALL,0,stock
+M0578," 0,22 ",-0.67 mm, 61 , Hall ,0,stock
+M0353,0.32 mm," -0,79 ",94 ms, Potentiometre ,1,banc_reparation
+M0294,0.58,-0.35 mm, 51 , Hall ,0,stock
+M0142,0.49,-0.43 mm,32, Potentiometre ,0,stock
+M0277,0.46,NR,136 ms,POTENTIOMETRE,1,banc_reparation
+M0567," 1,17 ",0.54, 77 ,POTENTIOMETRE,1,banc_reparation
+M0344," -0,60 "," -1,13 ", 58 ,potentiometre,1,banc_reparation
+M0429," 0,66 "," 0,44 ",NR,hall,1,banc_reparation
+M0418,-0.05 mm," -0,17 ",37 ms,POTENTIOMETRE,0,stock
+M0019,0.35,-0.03, 79 ,hall,0,stock
+M0523,0.40 mm," -0,17 ",134,potentiometre,1,banc_reparation
+M0222,0.87 mm," 0,83 ", 102 , Hall ,1,banc_reparation
+M0347,NR," 0,16 ",80,?,1,banc_reparation
+M0248," -0,42 ",-0.39,92, Potentiometre ,0,stock
+M0179,,-0.61,65 ms, Potentiometre ,0,stock
+M0194," 1,00 ",0.75 mm, 80 ,POTENTIOMETRE,1,banc_reparation
+M0174,0.03,-0.21, 96 ,hall,0,stock
+M0296,-0.12 mm," -0,71 ",98 ms,POTENTIOMETRE,0,stock
+M0040,-0.04 mm," -0,79 ", 104 ,HALL,1,banc_reparation
+M0577,-0.41," -0,64 ", 85 , Potentiometre ,0,stock
+M0119,-0.42," 0,74 ",107, Hall ,1,banc_reparation
+M0517," -0,32 ",-0.28,NR,hall,0,stock
+M0191,0.07,0.70,89,potentiometre,1,banc_reparation
+M0272,-1.12," -0,77 ", 54 , Hall ,1,banc_reparation
+M0032,0.29 mm," -0,06 ", 51 ,potentiometre,0,stock
+M0135,0.39,-0.71, 83 ,POTENTIOMETRE,1,banc_reparation
+M0163,0.45 mm,0.97 mm,105,potentiometre,1,banc_reparation
+M0361,0.10 mm," 0,39 ",80 ms,POTENTIOMETRE,0,stock
+M0572,0.58," -0,37 ",64, Hall ,1,banc_reparation
+M0426,-0.86,0.82,,hall,1,banc_reparation
+M0216," 0,44 ",0.64,64,potentiometre,0,stock
+M0171,-0.13,-0.51, 76 ,POTENTIOMETRE,0,stock
+M0448,?," 0,91 ",75,hall,1,banc_reparation
+M0154,-0.15," 0,52 ", 64 , Potentiometre ,0,stock
+M0384,-0.02," -0,10 ",80, Potentiometre ,0,stock
+M0052,-0.08 mm,0.84 mm, 93 ,potentiometre,1,banc_reparation
+M0474,-0.09 mm,-0.24,61,hall,0,stock
+M0050,-0.48," 0,36 ",106 ms,HALL,0,stock
+M0059," -0,44 ",-0.41 mm,118 ms,hall,1,banc_reparation
+M0260,0.21 mm," -0,05 ",?,potentiometre,0,stock
+M0270,0.54 mm,-0.21 mm, 84 ,potentiometre,0,stock
+M0023,-0.12,0.20 mm, 71 ,potentiometre,0,stock
+M0420," -0,26 ",-0.32 mm,84,hall,0,stock
+M0354," 0,04 ",0.16 mm,44 ms,potentiometre,0,stock
+M0437," -1,21 ",-0.42,107,POTENTIOMETRE,1,banc_reparation
+M0360," -0,22 ",-0.37 mm,75,HALL,0,stock
+M0358,-0.23," 0,14 ",55 ms,HALL,0,stock
+M0235,0.27," 0,33 ", 135 , Potentiometre ,1,banc_reparation
+M0133," -0,48 "," -0,64 ",64 ms,hall,1,banc_reparation
+M0137,-0.98," 1,10 ",86,potentiometre,1,banc_reparation
+M0434,-0.07," 0,79 ",69, Potentiometre ,0,stock
+M0328,0.28,-0.90,68 ms,potentiometre,1,banc_reparation
+M0513,-0.28,0.56 mm,88 ms,HALL,1,banc_reparation
+M0168,0.07 mm,0.29 mm,87, Hall ,0,stock
+M0307,0.05,-0.76, 91 ,HALL,1,banc_reparation
+M0049,-0.08,0.02, 88 , Hall ,0,stock
+M0400,0.64 mm,0.41 mm,82, Potentiometre ,0,stock
+M0509,NR,-0.37,53 ms,HALL,1,banc_reparation
+M0490," -0,39 ",0.21 mm,?,potentiometre,0,stock
+M0515,0.04 mm," 0,06 ",66,hall,0,stock
+M0351," 0,04 "," -0,68 ",71 ms,POTENTIOMETRE,0,stock
+M0405,0.82 mm,-0.01 mm,95 ms,POTENTIOMETRE,1,banc_reparation
+M0441,1.14,-0.02, 44 , Hall ,1,banc_reparation
+M0073," -0,16 "," 0,04 ", 93 ,HALL,0,stock
+M0472,-0.37 mm,0.18 mm,67 ms, Hall ,0,stock
+M0075,-0.63," -0,86 ",79, Hall ,1,banc_reparation
+M0430," 0,39 "," 0,14 ",74 ms,hall,0,stock
+M0230,0.74 mm,0.22 mm,44,hall,1,banc_reparation
+M0063,0.15," -0,21 ",47 ms, Potentiometre ,0,stock
+M0416,0.19 mm,0.05 mm,80 ms,potentiometre,0,stock
+M0086," 0,01 ",0.21,?,HALL,0,stock
+M0516,0.16,0.07,72,potentiometre,0,stock
+M0443,NR,-0.19,53,hall,1,banc_reparation
+M0001," 0,05 ",0.27 mm, 70 ,hall,0,stock
+M0147," 0,08 ",0.72 mm,79 ms,hall,0,stock
+M0592,0.27,-0.21,96 ms,hall,0,stock
+M0046,-1.29 mm," 0,86 ", 55 ,potentiometre,1,banc_reparation
+M0369," 0,01 ",-0.69 mm, 131 ,potentiometre,1,banc_reparation
+M0010,-0.03," 0,07 ",34, Hall ,0,stock
+M0148,0.37 mm,-1.18 mm,63 ms,hall,1,banc_reparation
+M0138,?," -0,27 ", 79 ,POTENTIOMETRE,0,stock
+M0244,-0.81 mm,0.65 mm,69 ms, Potentiometre ,1,banc_reparation
+M0106,-0.16," -0,29 ",32 ms, Potentiometre ,0,stock
+M0346,0.29," 0,35 ",82 ms,HALL,0,stock
+M0016,0.60 mm,-0.59, 88 , Hall ,1,banc_reparation
+M0469," 0,49 ",0.58 mm, 92 ,potentiometre,0,stock
+M0089," -0,15 ",0.40,89 ms,POTENTIOMETRE,0,stock
+M0422,-1.32,-0.59 mm,111, Potentiometre ,1,banc_reparation
+M0251," 0,52 "," -0,01 ",52,hall,0,stock
+M0098,0.17,0.09, 88 ,HALL,0,stock
+M0499,-0.15,0.00 mm,79 ms,potentiometre,0,stock
+M0250,-0.55,0.10,112 ms,POTENTIOMETRE,0,stock
+M0118,0.26 mm," -0,54 ",108 ms,POTENTIOMETRE,0,stock
+M0252,NR,-0.45 mm, 78 , Potentiometre ,0,stock
+M0257,0.11 mm,-0.20,81,potentiometre,0,stock
+M0301,0.67," 0,34 ",76 ms,hall,1,banc_reparation
+M0060," 0,09 "," -0,01 ",92 ms,HALL,0,stock
+M0164,-0.35,0.34, 88 ,?,0,stock
+M0583,-0.39 mm,0.47 mm,39, Hall ,0,stock
+M0159,0.72 mm,-0.28,30 ms,HALL,1,banc_reparation
+M0232," -0,60 ",0.40 mm,138,POTENTIOMETRE,1,banc_reparation
+M0243," -0,08 ",0.14, 49 , Hall ,0,stock
+M0245,-0.47 mm,0.03 mm,62,POTENTIOMETRE,0,stock
+M0228," -0,55 ",-0.18,71 ms, Hall ,0,stock
+M0176,-0.45 mm,-0.25 mm, 74 ,POTENTIOMETRE,0,stock
+M0097," -0,44 ",NR,82 ms, Potentiometre ,0,stock
+M0036," -0,18 "," -0,33 ", 101 ,POTENTIOMETRE,0,stock
+M0402,0.86 mm," 0,17 ",89,POTENTIOMETRE,0,stock
+M0295," 0,20 ",-1.23, 65 , Potentiometre ,1,banc_reparation
+M0427,0.07 mm,-1.27, 89 ,POTENTIOMETRE,1,banc_reparation
+M0560,-0.24,-0.02 mm, 57 , Hall ,0,stock
+M0519,0.83," -0,13 ",74 ms,POTENTIOMETRE,1,banc_reparation
+M0454," -0,04 "," 0,74 ", 125 ,potentiometre,1,banc_reparation
+M0536,-0.16,-0.51 mm,66,HALL,1,banc_reparation
+M0096," 0,92 ",-0.59,43 ms,HALL,1,banc_reparation
+M0543,1.59,-0.06 mm,46 ms,hall,1,banc_reparation
+M0189," -0,57 ",-0.53 mm, 63 ,HALL,1,banc_reparation
+M0220,0.98 mm,0.60,79 ms,HALL,1,banc_reparation
+M0287,0.61 mm,-0.57 mm,111 ms,POTENTIOMETRE,0,stock
+M0335," -0,33 "," 1,14 ",93 ms, Potentiometre ,1,banc_reparation
+M0198," -0,80 ",0.14 mm,41 ms,hall,1,banc_reparation
+M0206,0.17," -0,89 ",NR,POTENTIOMETRE,0,stock
+M0511,-0.78 mm,-0.06,100 ms,POTENTIOMETRE,0,stock
+M0256," -0,06 ",NR,104 ms, Hall ,0,stock
+M0595,1.19 mm,0.32 mm,43,HALL,1,banc_reparation
+M0149," 0,05 "," 0,70 ",67 ms,HALL,1,banc_reparation
+M0300,NR,0.46 mm, 107 ,HALL,1,banc_reparation
+M0421," 0,24 ",0.48 mm,73 ms,potentiometre,0,stock
+M0152,-1.35 mm,0.68 mm,88 ms,HALL,1,banc_reparation
